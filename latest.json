@@ -3,9 +3,10 @@
   "displayVersion": "1.9.0",
   "buildId": "20261207_091638",
   "channel": "stable",
-  "downloadUrl": "https://updates.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe",
-  "installerUrl": "https://updates.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe",
+  "downloadUrl": "https://dl.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe",
+  "installerUrl": "https://dl.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe",
   "installerMirrors": [
+    "https://updates.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe",
     "https://github.com/z17392982333-afk/AKLPeripheralDiagnosticPlatform-Updates/releases/download/v1.9.0-stability-20261207_091638/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe",
     "http://192.168.0.42:8080/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe"
   ],
