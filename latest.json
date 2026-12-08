@@ -1,20 +1,21 @@
 {
   "app": "AKLPeripheralDiagnosticPlatform",
-  "displayVersion": "1.8.74",
-  "buildId": "20261013_111013",
+  "displayVersion": "1.9.0",
+  "buildId": "20261207_091638",
   "channel": "stable",
-  "downloadUrl": "https://updates.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.8.74_openlogi-name-fallback_20261013_111013.exe",
-  "installerUrl": "https://updates.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.8.74_openlogi-name-fallback_20261013_111013.exe",
+  "downloadUrl": "https://updates.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe",
+  "installerUrl": "https://updates.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe",
   "installerMirrors": [
-    "https://github.com/z17392982333-afk/AKLPeripheralDiagnosticPlatform-Updates/releases/download/v1.8.74-openlogi-name-fallback-20261013_111013/AKLPeripheralDiagnosticPlatform_Setup_v1.8.74_openlogi-name-fallback_20261013_111013.exe",
-    "http://192.168.0.34:8080/AKLPeripheralDiagnosticPlatform_Setup_v1.8.74_openlogi-name-fallback_20261013_111013.exe"
+    "https://github.com/z17392982333-afk/AKLPeripheralDiagnosticPlatform-Updates/releases/download/v1.9.0-stability-20261207_091638/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe",
+    "http://192.168.0.42:8080/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe"
   ],
-  "sha256": "9EC8A8F6EB8B2DD2D9ECAC4412221B7FC541D803D967B489272455167BB6B154",
+  "sha256": "77CC304F6F9B78101A3C57C233B7726120DA1260746E6E71CD73F236EA0186A2",
   "mandatory": false,
-  "publishedAt": "2026-10-13T10:25:14Z",
-  "notes": "补充支持 HID++ 设备名称特性的设备产品名读取；现有产品库名称和有效设备名称仍优先，不改变电量、唯一编码、配对或连接判断。",
-  "version": "1.8.74",
-  "build": "openlogi-name-fallback_20261013_111013",
+  "publishedAt": "2026-12-08T01:41:37+00:00",
+  "notes": "稳定性更新：修复打开感应按键/磁轴检测时“函数不正确”导致崩溃；设备或文件读写出错不再关闭软件；鼠标断开后辅助进程不再崩溃；滚轮漏滚改为“滚轮计数”测试；打开窗口不再闪白屏；最小化的检测窗口可再次打开；设置文件防断电写坏；自动清理旧日志和备份",
+  "version": "1.9.0",
+  "build": "stability_20261207_091638",
   "required": false,
-  "sizeBytes": 100106351
+  "sizeBytes": 100476309,
+  "signature": "VfWe3dr2xBQav1dnjTkrnWjrXEjVqZvtNhPmReuEDqki1ax4V6uviWc72JofHn_mxDkbHwYfPEDizz3130m6AQ"
 }
