@@ -1,22 +1,22 @@
 {
   "app": "AKLPeripheralDiagnosticPlatform",
   "displayVersion": "1.9.0",
-  "buildId": "20261207_091638",
+  "buildId": "20261211_105759",
   "channel": "stable",
-  "downloadUrl": "https://dl.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe",
-  "installerUrl": "https://dl.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe",
+  "downloadUrl": "https://dl.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_105759.exe",
+  "installerUrl": "https://dl.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_105759.exe",
   "installerMirrors": [
-    "https://updates.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe",
-    "https://github.com/z17392982333-afk/AKLPeripheralDiagnosticPlatform-Updates/releases/download/v1.9.0-stability-20261207_091638/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe",
-    "http://192.168.0.42:8080/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261207_091638.exe"
+    "https://updates.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_105759.exe",
+    "https://github.com/z17392982333-afk/AKLPeripheralDiagnosticPlatform-Updates/releases/download/v1.9.0-stability-20261211_105759/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_105759.exe",
+    "http://192.168.0.42:8080/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_105759.exe"
   ],
-  "sha256": "77CC304F6F9B78101A3C57C233B7726120DA1260746E6E71CD73F236EA0186A2",
+  "sha256": "EC5100E48F74A9C82C77CC792C4B851C8A98D2C6F867DD83D8A860C73F055650",
   "mandatory": false,
-  "publishedAt": "2026-12-08T01:41:37+00:00",
-  "notes": "稳定性更新：修复打开感应按键/磁轴检测时“函数不正确”导致崩溃；设备或文件读写出错不再关闭软件；鼠标断开后辅助进程不再崩溃；滚轮漏滚改为“滚轮计数”测试；打开窗口不再闪白屏；最小化的检测窗口可再次打开；设置文件防断电写坏；自动清理旧日志和备份",
+  "publishedAt": "2026-12-11T11:11:13+00:00",
+  "notes": "功能更新：感应按键新增零点体检、回零改用原始读数精确判定并按满 10 次再下结论；PRO X3 SUPERSTRIKE 可比对触发点设置；接收器配对无需 G HUB，新增接收器检测（信号、金标准、压测、真假鉴定）；会话保存降频降低占用；重复错误日志去重",
   "version": "1.9.0",
-  "build": "stability_20261207_091638",
+  "build": "lan_20261211_105759",
   "required": false,
-  "sizeBytes": 100476309,
-  "signature": "VfWe3dr2xBQav1dnjTkrnWjrXEjVqZvtNhPmReuEDqki1ax4V6uviWc72JofHn_mxDkbHwYfPEDizz3130m6AQ"
+  "sizeBytes": 100534108,
+  "signature": "z1FtLNmgIAGz4aoWZDx8pWAoOEOuPHOPCz70fzH84EzX8exqdNZug3ESpb4x9bIhpxUYpfXV_BjJO32O6lCrOw"
 }
