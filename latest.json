@@ -1,22 +1,22 @@
 {
   "app": "AKLPeripheralDiagnosticPlatform",
   "displayVersion": "1.9.0",
-  "buildId": "20261211_105759",
+  "buildId": "20261211_133626",
   "channel": "stable",
-  "downloadUrl": "https://dl.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_105759.exe",
-  "installerUrl": "https://dl.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_105759.exe",
+  "downloadUrl": "https://dl.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_133626.exe",
+  "installerUrl": "https://dl.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_133626.exe",
   "installerMirrors": [
-    "https://updates.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_105759.exe",
-    "https://github.com/z17392982333-afk/AKLPeripheralDiagnosticPlatform-Updates/releases/download/v1.9.0-stability-20261211_105759/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_105759.exe",
-    "http://192.168.0.42:8080/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_105759.exe"
+    "https://updates.kl.gripe/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_133626.exe",
+    "https://github.com/z17392982333-afk/AKLPeripheralDiagnosticPlatform-Updates/releases/download/v1.9.0-stability-20261211_133626/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_133626.exe",
+    "http://192.168.0.42:8080/AKLPeripheralDiagnosticPlatform_Setup_v1.9.0_stability_20261211_133626.exe"
   ],
-  "sha256": "EC5100E48F74A9C82C77CC792C4B851C8A98D2C6F867DD83D8A860C73F055650",
+  "sha256": "CE25812D39C8DED72BE92BEFBCD5B442F5115446130588D40924E027036629FB",
   "mandatory": false,
-  "publishedAt": "2026-12-11T11:11:13+00:00",
-  "notes": "功能更新：感应按键新增零点体检、回零改用原始读数精确判定并按满 10 次再下结论；PRO X3 SUPERSTRIKE 可比对触发点设置；接收器配对无需 G HUB，新增接收器检测（信号、金标准、压测、真假鉴定）；会话保存降频降低占用；重复错误日志去重",
+  "publishedAt": "2026-12-11T13:49:36+00:00",
+  "notes": "修正版：感应按键快速连按时良品不再被误判“回零疑似”；磁轴键盘能识别没按却停住的键（判疑似并点名），其他键改判需重测；接收器压测、金标准测量时实时数值每秒刷新。另含上一版全部功能：零点体检、回零精确判定、X3 设置比对、免 G HUB 配对与接收器检测、降低占用",
   "version": "1.9.0",
-  "build": "lan_20261211_105759",
+  "build": "lan_20261211_133626",
   "required": false,
-  "sizeBytes": 100534108,
-  "signature": "z1FtLNmgIAGz4aoWZDx8pWAoOEOuPHOPCz70fzH84EzX8exqdNZug3ESpb4x9bIhpxUYpfXV_BjJO32O6lCrOw"
+  "sizeBytes": 100523624,
+  "signature": "A8CwqBxyOKK5y43cJDRDW4eOxc6M0DqNqUIVf-LFqKe8OC5GIoK7Vu2Ssnuzbj5Xa8-5qMUp6jjQBqTsAM71RQ"
 }
